@@ -11,9 +11,11 @@
 - **转载和拆用**包括网盘或群文件二传、打包进整合包、提取部件用于其他作品。不得删改署名或冒充作者。推荐给朋友时，请直接分享[官方发布页](https://github.com/MyRemme/YSM-MintTrack/releases/latest)。
 - **申请授权**请[私信 Remme](https://space.bilibili.com/1746890498)，说明用途、平台、是否营利、修改内容及分发范围。标注来源或未收到回复均不代表获得授权。
 
+**游戏内查看授权**　按 **Alt + Y** 选中「青镜 · 运动服」，点击左侧角色预览区上方的圆圈感叹号，即可在模型信息页看到授权摘要。点 Remme 作者卡可前往哔哩哔哩，点「主页」可访问 GitHub 仓库。
+
 以上限制适用于 Remme 有权授权的原创内容。第三方素材沿用各自的授权条款，包括 YSM Default 的 CC0 原始动作。详见[完整使用授权说明](LICENSE.txt)。
 
-**[下载双版本完整包 ZIP](https://github.com/MyRemme/YSM-MintTrack/releases/download/v1.0.1/MintTrack-YSM-2.6.0-2.6.5.zip)**　·　[查看发布页](https://github.com/MyRemme/YSM-MintTrack/releases/tag/v1.0.1)　·　[观看动作预览](preview/MintTrack.mp4)
+**[下载双版本完整包 ZIP](https://github.com/MyRemme/YSM-MintTrack/releases/download/v1.0.2/MintTrack-YSM-2.6.0-2.6.5.zip)**　·　[查看发布页](https://github.com/MyRemme/YSM-MintTrack/releases/tag/v1.0.2)　·　[观看动作预览](preview/MintTrack.mp4)
 
 > **完整包只解压一层。** 打开 `models`，按已安装的 YSM 版本选一个 `MintTrack.zip`，原样复制到游戏实例的 `config/yes_steve_model/custom/`。如果只下载了单版模型，直接复制，跳过解压。
 
