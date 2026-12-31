@@ -2,39 +2,59 @@
 
 **模型作者 [Remme](https://space.bilibili.com/1746890498)**　·　Minecraft Java 1.20.1　·　Forge　·　Yes Steve Model
 
-![青镜穿着蓝白运动服，左侧为挥手特写，右侧为正面、侧面和背面](preview/MintTrack.png)
+**[下载双版本完整包 ZIP](https://github.com/MyRemme/YSM-MintTrack/releases/download/v1.0.0/MintTrack-YSM-2.6.0-2.6.5.zip)**　·　[查看发布页](https://github.com/MyRemme/YSM-MintTrack/releases/tag/v1.0.0)　·　[观看动作预览](preview/MintTrack.mp4)
 
-## 下载
+> **完整包只解压一层。** 打开 `models`，按已安装的 YSM 版本选一个 `MintTrack.zip`，原样复制到游戏实例的 `config/yes_steve_model/custom/`。如果只下载了单版模型，直接复制，跳过解压。
 
-根据游戏里安装的 **Yes Steve Model（YSM）模组版本** 选择一份。两个文件都叫 `MintTrack.zip`，不用解压。
+![青镜的挥手特写和蓝白运动服正面、侧面、背面](preview/MintTrack.png)
 
-| YSM 版本 | 模型下载 | 内容 |
+## 选择版本
+
+在游戏的模组列表中找到 **Yes Steve Model**，查看它的版本号。两个模型包文件名相同，按所在文件夹区分。
+
+| YSM 版本 | 完整包内的位置 | 只下载模型 |
 | --- | --- | --- |
-| 2.6.5 | [下载 2.6.5 版](https://github.com/MyRemme/YSM-MintTrack/raw/refs/heads/main/models/2.6.5/MintTrack.zip) | 完整版，适用于本次测试的 Hunt 整合包 |
-| 2.6.0 | [下载 2.6.0 版](https://github.com/MyRemme/YSM-MintTrack/raw/refs/heads/main/models/2.6.0/MintTrack.zip) | 兼容版，保留相同的角色外观、轮盘动作和配饰 |
+| 2.6.5 | `models/2.6.5/MintTrack.zip` | [下载 2.6.5 版](https://github.com/MyRemme/YSM-MintTrack/raw/refs/heads/main/models/2.6.5/MintTrack.zip) |
+| 2.6.0 | `models/2.6.0/MintTrack.zip` | [下载 2.6.0 版](https://github.com/MyRemme/YSM-MintTrack/raw/refs/heads/main/models/2.6.0/MintTrack.zip) |
 
-[查看角色四视图](preview/Turnaround.png) · [下载 13 秒无声动作预览](https://github.com/MyRemme/YSM-MintTrack/raw/refs/heads/main/preview/MintTrack.mp4)
+本次实测的 Hunt 整合包使用 **2.6.5**。2.6.0 兼容版保留相同外观、四个轮盘动作和三件配饰，省去了新版的多行表达式选项和五个长矛动作条目。
 
 ## 安装与操作
 
-1. 在启动器中打开实际游玩的游戏实例目录。启用版本隔离时，请进入对应的版本文件夹。
-2. 把下载的 `MintTrack.zip` 原样放进 `config/yes_steve_model/custom/`。如果文件夹还没生成，请先装好 YSM 并进入一次单人世界。
-3. 重启游戏，进入世界后按 **Alt + Y**，在玩家模型列表里选择 **青镜 · 运动服**。英文环境下显示为 **Mint Track**。
-4. 按 **Alt + X** 打开轮盘，选择 **挥手眨眼、推眼镜、鞠躬、伸懒腰** 中的一个动作。
-5. 点 **配饰** 旁的蓝色齿轮，勾选要隐藏的眼镜、耳坠或发夹。三个开关可以自由组合，取消勾选后恢复显示。
+1. **找到实例目录。** 在启动器里打开实际游玩的版本文件夹。启用版本隔离时，使用对应整合包的目录。若还没有 `config/yes_steve_model/custom/`，先确认已安装 YSM，进入一次单人世界，再退出游戏。
+2. **复制模型。** 将所选的 `MintTrack.zip` 复制进去。安装后的路径应为 `config/yes_steve_model/custom/MintTrack.zip`。
+3. **选择角色。** 重启游戏进入世界，按 **Alt + Y**，在玩家模型列表中选「青镜 · 运动服」。英文名称为 **Mint Track**。
+4. **播放动作。** 按 **Alt + X** 打开轮盘，选「挥手眨眼」「推眼镜」「鞠躬」或「伸懒腰」。
+5. **切换配饰。** 点「配饰」旁的蓝色齿轮。勾选会隐藏对应的眼镜、耳坠或发夹，取消勾选会恢复显示。三个开关共有八种组合。
 
-如果按键不同，在「选项 → 控制 → 按键绑定」里查找「打开玩家模型界面」和「打开轮盘动画」。更新时请备份旧版，同一实例只保留一份模型。
+## 使用注意事项
 
-## 游戏里的表现
+- **更新前先备份。** 退出游戏，把旧版移到 `custom` 目录之外。同一实例只保留一份青镜，避免同时放入两个版本、同名展开目录或旧副本。
+- **模型没出现时**，检查是否误放了外层完整包，或把模型放进了 `mods`、`resourcepacks` 或其他整合包目录。保留内层 ZIP 的文件名和扩展名，别改成 `.ysm`。
+- **快捷键没反应时**，在「选项 → 控制 → 按键绑定」里查找「打开玩家模型界面」和「打开轮盘动画」，按实际绑定操作。遇到冲突可重新分配按键。
+- **隐藏眼镜后仍会做推镜手势。** 想看到指尖碰到镜框，请先取消勾选「隐藏眼镜」。
+- **播放轮盘动作时，第三人称手持物会暂时隐藏**，避免长枪或工具挡脸。动作结束或中途停止后恢复显示，背包里的物品保持不变。
+- **联机前请确认服务器设置。** 模型同步与其他玩家能否看到角色取决于服务器配置。实测范围为单人世界，未验证多人同步。不同光影、整合包和渲染设置下的颜色可能有差异。
+
+## 图片与视频
+
+完整包的 `preview` 文件夹里有五张 PNG 和一段 MP4。解压后可以离线查看，直接用播放器打开 `MintTrack.mp4` 即可。
+
+| 预览 | 内容 |
+| --- | --- |
+| [角色展示图](preview/MintTrack.png) | 挥手近景、服装细节与全身造型 |
+| [角色四视图](preview/Turnaround.png) | 正面、左侧、背面与右侧 |
+| [动作视频](preview/MintTrack.mp4) | 13.4 秒无声短片，1620 × 1080，30 帧/秒 |
+| [Hunt 游戏实拍](preview/Hunt.png) | 配套光影下的日间挥手画面 |
+| [双版本动作与配饰](preview/Actions.png) | 四个动作和配饰全部显示、全部隐藏的对照 |
+| [Hunt 持物对照](preview/Hunt-Items.png) | 挥手、推眼镜修复前后，以及收势和开镜效果 |
 
 ![青镜在 Hunt 的日间光影下挥手](preview/Hunt.png)
 
-- 隐藏眼镜后依然可以做推眼镜的手势。希望指尖触到镜框时，请先打开眼镜。
-- 做轮盘动作时暂时隐藏第三人称手持物，防止长枪或工具挡住脸。动作结束或停止后恢复显示，背包内容保持不变。
-- 测试环境为 Minecraft Java 1.20.1 和 Forge 47.4.20。YSM 2.6.0、2.6.5 均在独立单人世界测试，2.6.5 另在 Hunt 整合包和配套光影下复测。其他整合包、光影及多人服务器的显示效果可能不同。
+在 Minecraft Java 1.20.1、Forge 47.4.20 的独立单人世界中，YSM 2.6.0 和 2.6.5 各测试了四个动作与八种配饰状态的 32 组组合。2.6.5 另在 Hunt 整合包和专用光影下复测。
 
-## 署名
+## 署名与链接
 
-角色模型、贴图和自定义动作由 **Remme** 署名。部分基础动作和持物动作改编自 YSM Default 的 CC0 内容，原作者包括端木一动不动、甜粽子、星屑海螺等。
+模型、贴图和自定义动作由 **Remme** 署名。部分基础动作和持物动作改编自 YSM Default 的 CC0 内容，原作者包括端木一动不动、甜粽子、星屑海螺等。
 
-[Remme 的哔哩哔哩主页](https://space.bilibili.com/1746890498) · [模型仓库](https://github.com/MyRemme/YSM-MintTrack)
+[Remme 的哔哩哔哩主页](https://space.bilibili.com/1746890498) · [GitHub 模型仓库](https://github.com/MyRemme/YSM-MintTrack)
